@@ -196,7 +196,7 @@ for p in STYLE:
     k = [i for i in range(10) if ph[i] == p]
     ax.scatter(x[k], c[k], marker=STYLE[p]["marker"], s=40, color=STYLE[p]["color"],
                edgecolor="black", linewidth=0.5, label=p, zorder=3)
-offs = {"2020–21": (-14, -12), "2023–24": (5, 5), "2017–18": (5, -11), "2019–20": (-36, -3)}
+offs = {"2020–21": (-16, 6), "2023–24": (5, 5), "2017–18": (6, -4), "2019–20": (-36, -3)}
 for l, xv, cv in zip(labels, x, c):
     ax.annotate(l, (xv, cv), textcoords="offset points", xytext=offs.get(l, (5, 4)), fontsize=7)
 ax.set_xlabel("April–May ONI (°C)")

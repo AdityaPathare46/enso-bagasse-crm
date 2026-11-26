@@ -3,8 +3,8 @@
 Code and data for:
 
 > Chougule, N. K., Ambardekar, V., Pathare, A., Pawar, S., Waghmare, A., & Bhamare, P.
-> *Pre-monsoon ENSO state as an early warning of sugarcane crush and residue supply in Maharashtra, India.*
-> Submitted to *Climate Risk Management*.
+> *Pre-monsoon El Niño–Southern Oscillation state as an early warning of sugarcane crush and residue supply in Maharashtra, India.*
+> Submitted to *Environmental Science and Pollution Research*.
 
 The script reproduces every statistic in the paper and draws Figs. 1–4.
 
@@ -21,7 +21,7 @@ The script runs in a few seconds. Its printed output should match `expected_outp
 
 | File | Contents | Source |
 |---|---|---|
-| `data/maharashtra_cane_crush.csv` | Cane crushed in Maharashtra, 2015–16 to 2024–25 (Mt) | Vasantdada Sugar Institute statistics for 2021–22 and 2022–23. The other seasons are season totals reported in the trade and financial press; the source of each row is given in the file. |
+| `data/maharashtra_cane_crush.csv` | Cane crushed in Maharashtra, 2015–16 to 2024–25 (Mt) | Indian Sugar Mills Association (ISMA) state-wise season totals ('000 tonnes, converted to Mt), as published by ChiniMandi: <https://www.chinimandi.com/statistics/statewise-cane-crushed-by-sugar-factories-in-india/> (accessed 26 November 2026). All ten seasons come from this one series. |
 | `data/oni.ascii.txt` | Oceanic Niño Index (ERSSTv5), 3-month running means | NOAA Climate Prediction Center, <https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt> |
 
 All inputs are public, state-level aggregates. No factory-level or confidential data are used.
@@ -45,7 +45,7 @@ Random seeds are fixed, so results are identical on every run.
 
 ## Notes
 
-- The 2024–25 crush figure (84.33 Mt) was reported on 23 March 2025, near the end of the season. It is treated as the season total.
+- An earlier version of the data used press-reported totals for eight seasons. Some of these were mid-season figures (for example 76.76 Mt for 2017–18, against the ISMA full-season total of 95.36 Mt), so the series was replaced by the ISMA season totals.
 - An AI assistant (Claude, Anthropic) helped write this code. The authors reviewed it and checked its output against the paper, as stated in the manuscript.
 
 ## License
